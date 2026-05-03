@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home - ExploreWorld</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="lifestyle.html">Lifestyle</a>
+            <a href="contactus.html">Contact</a>
+            <button class="apply-btn" onclick="window.location.href='apply.html'">Apply</button>
+        </div>
+        <img src="https://img.icons8.com/fluency/48/000000/globe.png" alt="Logo" class="logo">
+    </nav>
+    <main>
+        <section class="hero">
+            <h1>Curated Lifestyles.</h1>
+            <p>Each itinerary is a narrative — designed around how you want to feel, not just where you want to go.</p>
+            <a href="apply.html" class="cta-btn">Start Your Adventure</a>
+        </section>
+
+        <section class="lifestyle-section">
+            <h2 style="color:var(--primary);font-size:2rem;font-weight:700;text-align:center;margin-bottom:2.5rem;">Featured Lifestyles</h2>
+            <div class="lifestyle-grid">
+                <div class="lifestyle-card" tabindex="0">
+                    <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=600&q=80" alt="Luxury Beach Retreat">
+                    <div class="card-content">
+                        <h3>Luxury Beach Retreat</h3>
+                        <p>Relax in style at the world’s most exclusive coastal resorts.</p>
+            <style>
+            .prominent-logo {
+              width: 72px !important;
+              height: 72px !important;
+              border-radius: 50%;
+              object-fit: cover;
+              box-shadow: 0 4px 24px rgba(11,19,43,0.18);
+              background: #fff;
+              border: 3px solid var(--primary);
+              margin-right: 2.5rem;
+              margin-left: 0;
+              z-index: 101;
+            }
+            .navbar {
+              display: flex;
+              align-items: center;
+              justify-content: flex-start;
+              gap: 2.5rem;
+            }
+            .navbar .nav-links {
+              flex: 1;
+              display: flex;
+              gap: 2.5rem;
+              justify-content: flex-end;
+            }
+            </style>
+                    </div>
+                </div>
+                <div class="lifestyle-card" tabindex="0">
+                <img src="Black and White Minimalist Fashion Street Wear Logo (1).jpg" alt="Logo" class="logo prominent-logo">
+                <div class="nav-links">
+                    <a href="home.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="lifestyle.html">Lifestyle</a>
+                    <a href="contactus.html">Contact</a>
+                    <button class="apply-btn" onclick="window.location.href='apply.html'">Apply</button>
+                </div>
+                    <div class="card-content">
+                        <h3>Wellness Escape</h3>
+                        <p>Rejuvenate with holistic wellness journeys in serene settings.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="apply-section" id="apply">
+            <h2>Apply for Your Curated Journey</h2>
+            <form class="apply-form" autocomplete="off">
+                <input type="text" name="name" placeholder="Name" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="text" name="country" placeholder="Country" required>
+                <textarea name="message" placeholder="Tell us about your dream trip..." required></textarea>
+                <button type="submit">Apply Now</button>
+            </form>
+        </section>
+
+        <section class="faq-section" id="faq">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">How do I start planning my trip? <span>+</span></div>
+                    <div class="faq-answer">Simply contact us or click the Apply button. We'll discuss your preferences and create a custom plan for you.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Can you help with visas and travel insurance? <span>+</span></div>
+                    <div class="faq-answer">Yes! We provide guidance and support for all travel documentation and insurance needs.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What makes ExploreWorld different? <span>+</span></div>
+                    <div class="faq-answer">Our personal touch, deep expertise, and commitment to your satisfaction set us apart from the rest.</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(q => {
+      q.addEventListener('click', function() {
+        const item = this.parentElement;
+        item.classList.toggle('open');
+        document.querySelectorAll('.faq-item').forEach(i => { if(i!==item) i.classList.remove('open'); });
+      });
+    });
+    </script>
+</body>
+</html>

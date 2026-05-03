@@ -1,0 +1,331 @@
+/* Luxury Lifestyle Brand CSS by Senior Front-End Developer */
+:root {
+  --primary: #0B132B;
+  --secondary: #3A506B;
+  --accent: #F4A261;
+  --bg: #F8F9FB;
+  --text: #1A1A1A;
+  --card-bg: #fff;
+  --shadow: 0 8px 32px rgba(11,19,43,0.08);
+  --radius: 1.5rem;
+  --transition: 0.3s cubic-bezier(.4,0,.2,1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+/* Sticky Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--card-bg);
+  box-shadow: 0 2px 16px rgba(11,19,43,0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 3vw;
+  border-radius: 0 0 var(--radius) var(--radius);
+  margin-bottom: 2.5rem;
+}
+.navbar .nav-links {
+  display: flex;
+  gap: 2.5rem;
+}
+.navbar a {
+  color: var(--secondary);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+  transition: color var(--transition);
+  padding: 0.3rem 0.7rem;
+  border-radius: 1rem;
+}
+.navbar a:hover {
+  color: var(--primary);
+  background: #f0f2f7;
+}
+.navbar .apply-btn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 2rem;
+  padding: 0.7rem 2.2rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-left: 2rem;
+  box-shadow: 0 4px 16px rgba(11,19,43,0.10);
+  transition: background var(--transition), box-shadow var(--transition);
+  cursor: pointer;
+  outline: none;
+}
+.navbar .apply-btn:hover {
+  background: var(--accent);
+  color: var(--primary);
+  box-shadow: 0 6px 24px rgba(244,162,97,0.18);
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-left: 2rem;
+}
+
+/* Hero Section */
+.hero {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(120deg,rgba(11,19,43,0.45),rgba(58,80,107,0.18)), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+  border-radius: var(--radius);
+  margin: 0 auto 3rem auto;
+  max-width: 1200px;
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+  padding: 5rem 2vw 6rem 2vw;
+  color: #fff;
+  text-align: center;
+  animation: fadeIn 1.2s cubic-bezier(.4,0,.2,1);
+}
+.hero h1 {
+  font-size: 3.2rem;
+  font-family: 'Montserrat', serif;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  margin-bottom: 1.2rem;
+  text-shadow: 0 2px 16px rgba(11,19,43,0.18);
+}
+.hero p {
+  font-size: 1.35rem;
+  font-weight: 400;
+  max-width: 600px;
+  margin: 0 auto 2.5rem auto;
+  color: #f8f9fb;
+  text-shadow: 0 1px 8px rgba(11,19,43,0.10);
+}
+.hero .cta-btn {
+  background: var(--accent);
+  color: var(--primary);
+  border: none;
+  border-radius: 2rem;
+  padding: 1.1rem 2.8rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  box-shadow: 0 4px 16px rgba(244,162,97,0.13);
+  transition: background var(--transition), color var(--transition), box-shadow var(--transition);
+  cursor: pointer;
+  outline: none;
+  margin-top: 1.2rem;
+}
+.hero .cta-btn:hover {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 8px 32px rgba(11,19,43,0.18);
+}
+
+/* Lifestyle Cards */
+.lifestyle-section {
+  max-width: 1200px;
+  margin: 0 auto 4rem auto;
+  padding: 0 2vw;
+}
+.lifestyle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 2.5rem;
+}
+.lifestyle-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition), box-shadow var(--transition);
+  cursor: pointer;
+  animation: fadeInUp 1s cubic-bezier(.4,0,.2,1);
+}
+.lifestyle-card:hover {
+  transform: scale(1.035);
+  box-shadow: 0 12px 36px rgba(11,19,43,0.13);
+}
+.lifestyle-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: var(--radius) var(--radius) 0 0;
+  transition: filter var(--transition);
+}
+.lifestyle-card:hover img {
+  filter: brightness(0.93) saturate(1.1);
+}
+.lifestyle-card .card-content {
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.lifestyle-card h3 {
+  font-size: 1.3rem;
+  color: var(--primary);
+  margin: 0 0 0.7rem 0;
+  font-weight: 700;
+}
+.lifestyle-card p {
+  color: var(--secondary);
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+/* Apply Section */
+.apply-section {
+  max-width: 600px;
+  margin: 4rem auto 4rem auto;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2.5rem 2rem 2.5rem 2rem;
+  animation: fadeIn 1.2s cubic-bezier(.4,0,.2,1);
+}
+.apply-section h2 {
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.apply-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+.apply-form input, .apply-form textarea, .apply-form select {
+  padding: 1rem 1.2rem;
+  border-radius: 1rem;
+  border: 1.5px solid #e0e4ea;
+  font-size: 1.1rem;
+  background: #f6f8fa;
+  transition: border-color var(--transition), box-shadow var(--transition);
+  outline: none;
+  font-family: inherit;
+}
+.apply-form input:focus, .apply-form textarea:focus, .apply-form select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 2px 12px rgba(11,19,43,0.10);
+}
+.apply-form textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+.apply-form button {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 2rem;
+  padding: 1.1rem 2.5rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 0.5rem;
+  box-shadow: 0 4px 16px rgba(11,19,43,0.10);
+  transition: background var(--transition), box-shadow var(--transition);
+  cursor: pointer;
+}
+.apply-form button:hover {
+  background: var(--accent);
+  color: var(--primary);
+  box-shadow: 0 8px 32px rgba(244,162,97,0.18);
+}
+
+/* FAQ Section */
+.faq-section {
+  max-width: 800px;
+  margin: 4rem auto 4rem auto;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2.5rem 2rem 2.5rem 2rem;
+  animation: fadeIn 1.2s cubic-bezier(.4,0,.2,1);
+}
+.faq-section h2 {
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.faq-item {
+  border-bottom: 1.5px solid #e0e4ea;
+  padding-bottom: 1.1rem;
+  transition: border-color var(--transition);
+}
+.faq-item:last-child {
+  border-bottom: none;
+}
+.faq-question {
+  font-size: 1.13rem;
+  font-weight: 600;
+  color: var(--secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: color var(--transition);
+}
+.faq-question:hover {
+  color: var(--primary);
+}
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s var(--transition), opacity 0.4s var(--transition);
+  color: var(--text);
+  font-size: 1.05rem;
+  margin-top: 0.5rem;
+}
+.faq-item.open .faq-answer {
+  max-height: 200px;
+  opacity: 1;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(60px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero { padding: 3rem 2vw 4rem 2vw; }
+  .lifestyle-section { padding: 0 1vw; }
+}
+@media (max-width: 700px) {
+  .navbar { flex-direction: column; gap: 1.2rem; padding: 1rem 2vw; }
+  .hero h1 { font-size: 2.1rem; }
+  .lifestyle-card img { height: 160px; }
+  .apply-section, .faq-section { padding: 1.2rem 0.5rem; }
+}
