@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ExploreWorld Travel Agency</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2d8cff;
+            --accent: #ffb347;
+            --bg: #f7f9fb;
+            --text: #222;
+            --cta: #ff7043;
+        }
+        body {
+            margin: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+        }
+        header {
+            background: var(--primary);
+            color: #fff;
+            padding: 2rem 0 1.5rem 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+        header p {
+            margin: 0.5rem 0 0 0;
+            font-size: 1.2rem;
+            font-weight: 400;
+        }
+        nav {
+            margin-top: 1.5rem;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 1.2rem;
+            font-weight: 700;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: var(--accent);
+        }
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 3rem 1rem 2rem 1rem;
+            background: linear-gradient(120deg, #e0f0ff 60%, #fff 100%);
+        }
+        .hero img {
+            width: 320px;
+            max-width: 90vw;
+            border-radius: 1.5rem;
+            box-shadow: 0 8px 32px rgba(45,140,255,0.12);
+            margin-bottom: 2rem;
+        }
+        .hero h2 {
+            font-size: 2rem;
+            margin: 0 0 1rem 0;
+            color: var(--primary);
+        }
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .cta-btn {
+            background: var(--cta);
+            color: #fff;
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 2rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 4px 16px rgba(255,112,67,0.12);
+            transition: background 0.2s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .cta-btn:hover {
+            background: #ff5722;
+        }
+        section {
+            max-width: 900px;
+            margin: 3rem auto;
+            padding: 2rem 1rem;
+            background: #fff;
+            border-radius: 1.2rem;
+            box-shadow: 0 2px 16px rgba(45,140,255,0.07);
+        }
+        section h3 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 2rem;
+            justify-content: center;
+        }
+        .service-card {
+            background: var(--bg);
+            border-radius: 1rem;
+            box-shadow: 0 2px 8px rgba(45,140,255,0.06);
+            padding: 1.5rem;
+            flex: 1 1 220px;
+            max-width: 260px;
+            min-width: 200px;
+            text-align: center;
+        }
+        .service-card h4 {
+            margin: 0.5rem 0 0.7rem 0;
+            color: var(--accent);
+        }
+        .service-card p {
+            font-size: 0.98rem;
+            color: #444;
+        }
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            justify-content: center;
+        }
+        .about-img {
+            flex: 1 1 220px;
+            max-width: 260px;
+            min-width: 180px;
+            border-radius: 1rem;
+            box-shadow: 0 2px 8px rgba(45,140,255,0.08);
+        }
+        .about-text {
+            flex: 2 1 320px;
+            min-width: 220px;
+        }
+        footer {
+            background: var(--primary);
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem 0 1rem 0;
+            margin-top: 3rem;
+            border-radius: 1.2rem 1.2rem 0 0;
+        }
+        @media (max-width: 700px) {
+            .services, .about {
+                flex-direction: column;
+                align-items: center;
+            }
+            section {
+                margin: 2rem 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ExploreWorld Travel Agency</h1>
+        <p>Your gateway to unforgettable journeys and new adventures.</p>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Travel Adventure">
+        <h2>Discover. Explore. Experience.</h2>
+        <p>
+            As a passionate travel consultant, I help people explore the world with ease and excitement. From custom itineraries to group tours, I ensure every journey is memorable and stress-free. Ready to start your adventure?
+        </p>
+        <a href="#about" class="cta-btn">Learn More About Us</a>
+    </div>
+
+    <section id="services">
+        <h3>Our Services</h3>
+        <div class="services">
+            <div class="service-card">
+                <h4>Custom Itineraries</h4>
+                <p>Personalized travel plans tailored to your interests, budget, and schedule for a unique experience.</p>
+            </div>
+            <div class="service-card">
+                <h4>Group Tours</h4>
+                <p>Join like-minded travelers on expertly guided tours to top destinations around the globe.</p>
+            </div>
+            <div class="service-card">
+                <h4>Flight & Hotel Booking</h4>
+                <p>Seamless booking of flights, hotels, and transfers with exclusive deals and support.</p>
+            </div>
+            <div class="service-card">
+                <h4>Travel Consultation</h4>
+                <p>Expert advice on visas, travel insurance, and destination tips to make your trip hassle-free.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about">
+            <img class="about-img" src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="About ExploreWorld">
+            <div class="about-text">
+                <h3>About ExploreWorld</h3>
+                <p>
+                    ExploreWorld Travel Agency is dedicated to making travel dreams come true. With years of experience in the industry, I have helped hundreds of clients discover new places, cultures, and experiences. My mission is to provide personalized service, expert guidance, and unforgettable journeys for every traveler.
+                </p>
+                <p>
+                    Whether you're planning a solo adventure, a romantic getaway, or a family vacation, I am here to help you every step of the way. Let's make your next trip extraordinary!
+                </p>
+                <a href="#contact" class="cta-btn">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h3>Contact</h3>
+        <p>Ready to plan your next adventure? Reach out for a free consultation!</p>
+        <form style="max-width:400px;margin:auto;">
+            <input type="text" placeholder="Your Name" required style="width:100%;padding:0.7rem;margin-bottom:1rem;border-radius:0.5rem;border:1px solid #ccc;">
+            <input type="email" placeholder="Your Email" required style="width:100%;padding:0.7rem;margin-bottom:1rem;border-radius:0.5rem;border:1px solid #ccc;">
+            <textarea placeholder="How can I help you?" required style="width:100%;padding:0.7rem;margin-bottom:1rem;border-radius:0.5rem;border:1px solid #ccc;min-height:80px;"></textarea>
+            <button type="submit" class="cta-btn" style="width:100%;">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2024 ExploreWorld Travel Agency. Designed by a passionate travel consultant.
+    </footer>
+</body>
+</html>
